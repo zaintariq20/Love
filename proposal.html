@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<title>Will Aap Be Mine Forever? ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+<nav>
+
+<div class="logo">🌷 Alina</div>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="gallery.html">Gallery</a></li>
+
+<li><a href="letter.html">Letter</a></li>
+
+<li><a href="proposal.html">Proposal</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section class="proposal-page">
+
+<h1>💍</h1>
+
+<h2>Meri Pyari Alina ❤️</h2>
+
+<p>
+
+Main chahta hoon ke meri zindagi ka har naya safar sirf Aap ke saath ho.
+
+Main wada karta hoon ke hamesha Aap ki respect karunga.
+
+Har mushkil mein Aap ka saath dunga.
+
+Kabhi Aap ka haath nahi chhorunga.
+
+<br><br>
+
+Kya Aap Mere Se Shaddi Kerein Gi? 
+
+❤️
+
+</p>
+
+<div class="buttons">
+
+<button id="yesBtn">
+
+Yes ❤️
+
+</button>
+
+<button id="noBtn">
+
+No 💔
+
+</button>
+
+</div>
+
+<div id="finalMessage">
+
+<h2>🥹🫶🏻❤️</h2>
+
+<h1>I Love You Forever Alinaa 🌷</h1>
+
+<p>
+
+Mujhe pata tha...
+
+Aap "Yes" hi kahengi. ❤️
+
+<br><br>
+
+Allah kare ham dono hamesha sath rahee.
+
+Or hamehsa khush rahee.
+
+Ameennnnnn......
+
+</p>
+
+</div>
+
+</section>
+
+<script>
+
+const yes=document.getElementById("yesBtn");
+
+const no=document.getElementById("noBtn");
+
+const final=document.getElementById("finalMessage");
+
+yes.onclick=function(){
+
+final.style.display="block";
+
+yes.style.display="none";
+
+no.style.display="none";
+
+document.body.style.background="#ffe4ef";
+
+}
+
+function moveButton(){
+
+let x=Math.random()*(window.innerWidth-160);
+
+let y=Math.random()*(window.innerHeight-100);
+
+no.style.position="fixed";
+
+no.style.left=x+"px";
+
+no.style.top=y+"px";
+
+}
+
+no.addEventListener("mouseover",moveButton);
+
+no.addEventListener("touchstart",function(e){
+
+e.preventDefault();
+
+moveButton();
+
+});
+
+</script>
+
+</body>
+
+</html>
